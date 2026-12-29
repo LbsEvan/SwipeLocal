@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">PhotoSwipe</string>
+    <string name="app_name">SwipeLocal</string>
     <string name="trash_error">System trash unavailable. Originals kept.</string>
     <string name="trash_legacy">Trash and move require Android 11. Original kept.</string>
     <string name="copy_error">Could not save to %1$s. Original kept.</string>
@@ -103,11 +103,11 @@
 
     <string name="settings_storage_header">Storage</string>
     <string name="settings_folder_root">Folder root</string>
-    <string name="settings_folder_root_subtitle">Where PhotoSwipe creates new gallery folders.</string>
+    <string name="settings_folder_root_subtitle">Where SwipeLocal creates new gallery folders.</string>
 
     <string name="settings_appearance_header">Appearance</string>
     <string name="settings_theme">Theme</string>
-    <string name="settings_theme_subtitle">Choose how PhotoSwipe looks.</string>
+    <string name="settings_theme_subtitle">Choose how SwipeLocal looks.</string>
     <string name="settings_theme_system">System</string>
     <string name="settings_theme_light">Light</string>
     <string name="settings_theme_dark">Dark</string>
@@ -123,7 +123,7 @@
 
     <string name="settings_about_header">About</string>
     <string name="settings_about_version">Version %1$s (build %2$d)</string>
-    <string name="settings_about_blurb">PhotoSwipe is an open-source photo sorter for Android. Privacy-first, no tracking, no ads.</string>
+    <string name="settings_about_blurb">SwipeLocal sorts your gallery offline, with no internet permission. Based on PhotoSwipe by Leon.</string>
     <string name="settings_about_repo">Open the GitHub repository</string>
 
     <string name="dialog_confirm">Confirm</string>

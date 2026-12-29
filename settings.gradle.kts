@@ -20,5 +20,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "ImageSorterApp"
+rootProject.name = "SwipeLocal"
 include(":app")

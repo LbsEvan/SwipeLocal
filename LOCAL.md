@@ -1,4 +1,4 @@
-# PhotoSwipe 本地版
+# 轻划 SwipeLocal 构建说明
 
 包名 `io.github.lbsevan.photoswipe`。可与上游版本同时安装；各自的整理记录独立，两者访问的是同一份系统相册。
 
@@ -13,6 +13,12 @@ android-gradle testDebugUnitTest lintDebug assembleDebug assembleRelease --max-w
 `~/.local/bin/android-gradle` 仅对该命令设置 JDK 17 和 `~/Android/Sdk`，沿用仓库 Gradle Wrapper 和 `~/.gradle` 缓存。其他机器可配置 JDK 17、SDK 34 和 Build Tools 34.0.0 后直接使用 `./gradlew`。不要同时在同一目录启动两个构建。
 
 正式包位于 `app/build/outputs/apk/release/app-release.apk`。签名文件 `~/.config/photoswipe/signing/release.p12` 和口令文件 `password` 仅限本机用户读取。请将二者加密离线备份，不要提交或分享。丢失密钥就无法用原签名升级。调试包使用独立的 `.debug` 包名。
+
+## 稳定版发布
+
+在 `main` 上更新 `versionCode`、`versionName` 和 `CHANGELOG.md`，通过测试后在本机签名。核对证书后创建 `v主版本.次版本.补丁号` 格式的标签。在 GitHub Release 草稿中先上传 `SwipeLocal.apk`，写入文件 SHA-256，再发布为稳定版。固定文件名用于 README 中的下载链接。不要把密钥或口令交给 GitHub Actions。
+
+[安装包保留工作流](.github/workflows/retain-apks.yml) 按发布时间保留最近 10 个含 APK 的稳定版。仅删除更早稳定版的 APK 附件，其他附件、发布记录、标签、预发布版和草稿均保留。如果在发布后补传 APK，可从 Actions 手动运行该工作流。
 
 ## 数据与兼容性
 

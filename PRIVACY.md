@@ -1,4 +1,4 @@
-# PhotoSwipe 隐私说明
+# 轻划 SwipeLocal 隐私说明
 
 适用于 LbsEvan 独立维护的 Android 版（`io.github.lbsevan.photoswipe`）。
 

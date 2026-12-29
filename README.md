@@ -1,14 +1,30 @@
-# PhotoSwipe · 离线相册整理
+# 轻划 · SwipeLocal
 
-在 Android 手机上用四个方向的滑动整理照片和视频。支持中文界面，整理记录保存在本机，无需登录。应用不申请联网权限。
+在 Android 手机上滑动整理照片和视频。**全离线，无联网权限，无需账号。** 左滑待删除，右滑保留，上滑收藏，下滑归类。
+
+**[下载最新稳定版 APK](https://github.com/LbsEvan/SwipeLocal/releases/latest/download/SwipeLocal.apk)** · [历史版本](https://github.com/LbsEvan/SwipeLocal/releases) · [隐私说明](PRIVACY.md)
+
+## 你的照片，你来决定
+
+- **按需授权**：Android 13 起，首次只申请照片相关权限，打开视频整理再申请视频权限。Android 14 起可只授权选定的照片。无需相机、定位或所有文件访问权限。
+- **确认后再移入回收站**：左滑只加入待处理列表，系统确认后才移入回收站。建议使用 Android 11 或以上版本。
+- **整理记录留在本机**：关闭应用云备份和设备迁移。系统相册或其他应用的云同步由各自的设置控制。
+
+## 安装与更新
+
+从 v1.3.3 起，中文名称为「轻划」，英文名称为 SwipeLocal。使用本项目旧版 PhotoSwipe v1.3.2 的用户可直接覆盖安装。包名、签名和原有 `PhotoSwipe` 照片目录保持不变。
+
+应用内没有自动更新。请从本仓库的 GitHub Releases 下载 `SwipeLocal.apk`，文件的 SHA-256 见对应版本说明。保留最近 10 个稳定版的安装包，更早版本保留发布记录、标签与源码。
+
+签名证书 SHA-256：`a54e44ce54fd1a13a09182b0295a7c5a73fa65a8582860918e2972e7437f6689`
 
 ## 项目来源与致谢
 
-本项目从 [Leonxlnx/image-sorter-app](https://github.com/Leonxlnx/image-sorter-app) 的 **`main` 分支** Fork 而来。起点是提交 [`3430f0a`](https://github.com/Leonxlnx/image-sorter-app/tree/3430f0a708d55e096ee5f98494e864ab1b9a4007)，对应上游 **[v1.3.1](https://github.com/Leonxlnx/image-sorter-app/releases/tag/v1.3.1)**。该提交与上游 v1.3.1 标签 [`af1f792`](https://github.com/Leonxlnx/image-sorter-app/commit/af1f79297921fccb44b441af776387c8f87ed73a) 之间只有 README 安装说明的差异，应用源码相同。
+轻划源自 [Leonxlnx/image-sorter-app](https://github.com/Leonxlnx/image-sorter-app) 的 **`main` 分支**。起点是提交 [`3430f0a`](https://github.com/Leonxlnx/image-sorter-app/tree/3430f0a708d55e096ee5f98494e864ab1b9a4007)，对应上游 **[v1.3.1](https://github.com/Leonxlnx/image-sorter-app/releases/tag/v1.3.1)**。该提交与上游 v1.3.1 标签 [`af1f792`](https://github.com/Leonxlnx/image-sorter-app/commit/af1f79297921fccb44b441af776387c8f87ed73a) 之间只有 README 安装说明的差异，应用源码相同。
 
 感谢 **[Leon（Leonxlnx）](https://github.com/Leonxlnx)** 开发 PhotoSwipe，并以 [MIT 许可证](LICENSE) 开放源码。原作的四向滑动、批量确认和文件夹管理，让我们能直接在一套好用的交互基础上继续开发。
 
-从 **v1.3.2** 起，LbsEvan 在本仓库的 `main` 分支独立维护和发布，按日常使用需求迭代。后续版本号和开发计划由本仓库管理，暂无定期同步上游的计划。下文的改动和使用说明仅适用于本仓库版本。
+从 **v1.3.2** 起，LbsEvan 独立维护。新仓库从[原维护仓库](https://github.com/LbsEvan/image-sorter-app)的 v1.3.2 源码快照起步，后续开发和发布统一在这里进行。
 
 ## v1.3.2 做了哪些改动
 

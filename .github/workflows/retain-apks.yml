@@ -1,0 +1,47 @@
+name: Keep the latest 10 stable APKs
+
+on:
+  release:
+    types: [published, released]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: retain-stable-apks
+
+jobs:
+  prune:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Remove only APK assets from older stable releases
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: python
+        run: |
+          import json, os, re, subprocess
+
+          base = f"repos/{os.environ['GITHUB_REPOSITORY']}/releases"
+          pages = json.loads(subprocess.check_output(
+              ["gh", "api", "--paginate", "--slurp", base + "?per_page=100"]
+          ))
+          batches = {}
+          for page in pages:
+              for release in page:
+                  if release["draft"] or release["prerelease"] or not release["published_at"]:
+                      continue
+                  if not re.fullmatch(r"v\d+\.\d+\.\d+", release["tag_name"]):
+                      continue
+                  apks = [a for a in release["assets"]
+                          if a["state"] == "uploaded" and a["name"].lower().endswith(".apk")]
+                  if apks:
+                      batches[release["id"]] = (release["published_at"], release["tag_name"], apks)
+
+          ordered = sorted(batches, key=lambda i: (batches[i][0], i), reverse=True)
+          print(f"Found {len(ordered)} stable releases with APKs; keeping the latest 10.")
+          for release_id in ordered[10:]:
+              _, tag, apks = batches[release_id]
+              for apk in apks:
+                  print(f"Removing APK asset {apk['id']} from {tag}")
+                  subprocess.run(["gh", "api", "--method", "DELETE",
+                                  f"{base}/assets/{int(apk['id'])}"], check=True)

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">PhotoSwipe</string>
+    <string name="app_name">轻划</string>
     <string name="trash_error">系统回收站不可用，已保留原图。</string>
     <string name="trash_legacy">回收站和移动功能需要 Android 11 或以上版本，已保留原图。</string>
     <string name="copy_error">无法保存到“%1$s”，已保留原图。</string>
@@ -107,7 +107,7 @@
     <string name="settings_reset_all_confirm">保留文件夹、整理记录和相册内容，仅重置设置。</string>
     <string name="settings_about_header">关于</string>
     <string name="settings_about_version">版本 %1$s（构建 %2$d）</string>
-    <string name="settings_about_blurb">PhotoSwipe 在本机整理照片，无广告，无跟踪。</string>
+    <string name="settings_about_blurb">轻划 SwipeLocal · 全离线整理相册。无联网权限，按需访问照片和视频。基于 Leon 的 PhotoSwipe 开发。</string>
     <string name="settings_about_repo">打开 GitHub 仓库</string>
     <string name="dialog_confirm">确认</string>
     <string name="dialog_cancel">取消</string>

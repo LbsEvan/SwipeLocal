@@ -77,7 +77,7 @@ import com.leonxlnx.imagesorter.data.SortOrder
 import com.leonxlnx.imagesorter.ui.theme.ThemeMode
 import kotlinx.coroutines.launch
 
-private const val REPO_URL = "https://github.com/Leonxlnx/image-sorter-app"
+private const val REPO_URL = "https://github.com/LbsEvan/SwipeLocal"
 
 @Composable
 fun SettingsScreen() {
